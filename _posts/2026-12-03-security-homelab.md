@@ -12,9 +12,9 @@ I now have a working security lab where I can build Windows and Linux machines f
 
 ## Why I built this
 
-I've tinkered with homelabs for years with a friend. This time I wanted something closer to how real infrastructure is run: templates instead of hand-built VMs, secrets kept out of plain text, and an isolated network for attack and malware practice. To get there, I followed The Homelab Almanac from the Taggart Institute, chapter by chapter.
+I've tinkered with homelabs for years with a friend. This time I wanted something closer to how real infrastructure is run: templates instead of hand-built VMs, secrets kept out of plain text, and an isolated network for attack and malware practice.
 
-This post covers everything through Chapter 17: the network, the jumpbox, DNS, a private certificate authority, five Packer templates, Terraform and Ansible. I also kept notes on what broke along the way, which taught me more than the parts that worked.
+This post covers everything: the network, the jumpbox, DNS, a private certificate authority, five Packer templates, Terraform and Ansible. I also kept notes on what broke along the way, which taught me more than the parts that worked.
 
 ## How the lab is laid out
 

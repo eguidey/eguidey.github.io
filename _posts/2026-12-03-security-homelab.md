@@ -20,7 +20,7 @@ This post covers everything: the network, the jumpbox, DNS, a private certificat
 
 Everything runs on one Proxmox node named `pve`. An OPNsense VM routes between my home network and two internal lab networks. Infrastructure holds the tools I trust, and the Isolation Lab holds machines I plan to attack or infect.
 
-{% include figure.html src="/assets/images/homelab/01-architecture.png" alt="Lab architecture: a home network with Tailscale feeds an OPNsense router on the Proxmox host, which serves an Infrastructure network with the jumpbox and an Isolation Lab network with the lab VMs." caption="One Proxmox host, two lab networks behind OPNsense." %}
+{% include figure.html src="/assets/images/01-architecture.png" alt="Lab architecture: a home network with Tailscale feeds an OPNsense router on the Proxmox host, which serves an Infrastructure network with the jumpbox and an Isolation Lab network with the lab VMs." caption="One Proxmox host, two lab networks behind OPNsense." %}
 
 The jumpbox is the only place I work from. It holds the build tools and the Seclab repo, and it reaches both networks, so lab machines never need direct access to my home network.
 

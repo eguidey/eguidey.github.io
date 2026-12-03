@@ -4,7 +4,7 @@ title: "Building a Security Homelab from Scratch: Proxmox, Packer, Terraform & A
 description: "A Proxmox lab with an isolated attack network, five VM templates built from code, and VMs deployed and configured with Terraform and Ansible."
 categories: projects
 tags: [homelab, proxmox, infrastructure-as-code, projects]
-image: /assets/images/homelab/01-architecture.png
+image: /assets/images/01-architecture.png
 stack: "Proxmox VE · OPNsense · Packer · Terraform · Ansible · KeePassXC · Tailscale"
 ---
 
